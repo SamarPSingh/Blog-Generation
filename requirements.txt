@@ -4,7 +4,7 @@ langchain_community
 langchain_core
 langchain_groq
 watchdog
-langgraph-cli[inmen]
+langgraph-cli[inmem]
 fastapi
 uvicorn
 colorama
